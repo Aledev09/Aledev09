@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./frieren.gif" width="100%" height="460" alt="Banner" />
+  <img src="./frieren.gif" width="90%" height="400" alt="Banner" />
 <div align="center">
 
 ---
