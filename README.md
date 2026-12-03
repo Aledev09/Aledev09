@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./frieren.gif" style="width: 100%; max-height: 260px; object-fit: cover;" alt="Banner" />
+  <img src="./frieren.gif" width="100%" height="260" alt="Banner" />
 </div>
 
 ### Hi 👋, I'm ale
@@ -8,7 +8,7 @@
 
 <div align="left">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=E6EDF3¢er=false&vCenter=true&width=520&lines=just+a+casual+guy+learning+about+coding;exploring+physics+%26+simulations+along+the+way;breaking+things+and+figuring+out+how+they+work" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=E6EDF3&center=false&vCenter=true&width=520&lines=just+a+casual+guy+learning+about+coding;exploring+physics+%26+simulations+along+the+way;breaking+things+and+figuring+out+how+they+work" alt="Typing SVG" />
   </a>
 </div>
 
