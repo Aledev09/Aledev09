@@ -2,6 +2,7 @@
   <img src="./frieren.gif" width="100%" height="460" alt="Banner" />
 <div align="center">
 
+---
 ## Hi 👋, I'm ale
 
 `CS & Computational Physics`
@@ -12,6 +13,7 @@
   </a>
 <div align="center">
 
+---
 ## 🚀 About me
 
 Ale, here — just a casual guy learning about coding, math, and how things work, with a strong interest in physics and computational problems.
